@@ -9,7 +9,7 @@
 [官网](https://cloudxi.cc.cd) · [下载安装包](https://github.com/Theophania-G/TeamFiles/releases/latest) · [产品文档](https://cloudxi.cc.cd/#docs) · [常见问题](https://cloudxi.cc.cd/#faq)
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D4?logo=windows&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.0.2-orange)
+![Version](https://img.shields.io/badge/version-1.1.0-orange)
 ![License](https://img.shields.io/badge/license-Proprietary-red)
 
 </div>
@@ -33,7 +33,7 @@ TeamFiles 面向设计与工程团队：一个团队 = 一个项目工作空间�
 ## 下载安装
 
 - 官网下载：<https://cloudxi.cc.cd>
-- GitHub Releases：<https://github.com/Theophania-G/TeamFiles/releases/latest>（`TeamFiles-1.0.2-Setup.exe`）
+- GitHub Releases：<https://github.com/Theophania-G/TeamFiles/releases/latest>（`TeamFiles-1.1.0-Setup.exe`）
 - 支持 Windows 10 / 11 (x64)；免管理员权限安装
 
 ## 许可证
